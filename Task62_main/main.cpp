@@ -1,5 +1,10 @@
 #include "logic.h"
 
+
+// решил все таски сделать в одном проекте
+
+
+
 int main() {
 	int size;
 	do {
@@ -17,6 +22,13 @@ int main() {
 
 	cout << "Recursion result: " << find_sum(array, size) << endl;
 	cout << "Cycle result: " << find_sum2(array, size) << endl;
+
+	get_reverse(array, size);
+	cout << "Reversed sequence: ";
+	for (int i = 0; i < size; i++) {
+		cout << array[i] << " ";
+	}
+	cout << endl;
 
 	delete[] array;
 	return 0;
