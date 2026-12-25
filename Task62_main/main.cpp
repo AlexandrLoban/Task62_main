@@ -1,10 +1,5 @@
 #include "logic.h"
 
-
-// решил все таски сделать в одном проекте
-
-
-
 int main() {
 	int size;
 	do {
