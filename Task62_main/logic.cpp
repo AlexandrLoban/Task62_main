@@ -32,7 +32,3 @@ int find_sum2(int* array, int size) {
 
 	return sum;
 }
-
-
-	reverse_recursion(array, 0, size - 1);
-}
